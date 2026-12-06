@@ -1,8 +1,8 @@
 # Call the Bitcoin number
 
-[![make.fun](https://make.fun/badge/rank/feifei123111/micro15-btc-number)](https://make.fun/bounty/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
-[![make.fun](https://make.fun/badge/reward/feifei123111/micro15-btc-number)](https://make.fun/bounty/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
-[![make.fun](https://make.fun/badge/entries/feifei123111/micro15-btc-number)](https://make.fun/bounty/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
+[![make.fun · u-clever-harbor-75-call-the-bitcoin-number-858dd2c2](https://make.fun/badge/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2.svg)](https://make.fun/bounty/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
+[![rank](https://make.fun/badge/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2/feifei123111/micro15-btc-number/rank.svg)](https://make.fun/bounty/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
+[![reward](https://make.fun/badge/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2/feifei123111/micro15-btc-number/reward.svg)](https://make.fun/bounty/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
 
 Entry for the [make.fun](https://make.fun) micro contest
 [Call the Bitcoin number](https://make.fun/bounty/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
